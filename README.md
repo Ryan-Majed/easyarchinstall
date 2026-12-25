@@ -1,0 +1,2 @@
+# easyarchinstall
+This isnt vibecoded :)
